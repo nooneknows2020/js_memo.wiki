@@ -37,7 +37,7 @@ handleData({"name": "Yamada", "age": 26});
 
 この応答がブラウザで実行されると、handleData関数が呼び出され、JSONデータがその引数として渡されます。
 
-## 代替手段
+## 代替手段:CORS
 
 現代のWeb開発では、セキュリティ上の懸念からJSONPの使用は減少しており、代わりにCORS（Cross-Origin Resource Sharing）の使用が推奨されています。CORSは、より安全にクロスドメインリクエストを行うことができます。
 
