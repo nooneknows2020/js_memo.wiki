@@ -24,7 +24,8 @@ function handleData(data) {
 }
 
 var script = document.createElement('script');
-script.src = 'https://example.com/api/data?callback=handleData';
+// script.src = 'https://example.com/api/data?callback=handleData';
+script.src = './data.jsonp';
 document.body.appendChild(script);
 ```
 
